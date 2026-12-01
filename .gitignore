@@ -1,0 +1,9 @@
+# Eclipse & Maven
+.metadata/
+**/target/
+.classpath
+.project
+.settings/
+
+# Env secrets
+.env

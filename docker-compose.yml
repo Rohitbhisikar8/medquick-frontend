@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: medquick-pg
+    environment:
+      POSTGRES_DB: medquick_db
+      POSTGRES_USER: medquick_user
+      POSTGRES_PASSWORD: medquick_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - medquick_pg_data:/var/lib/postgresql/data
+
+volumes:
+  medquick_pg_data:
