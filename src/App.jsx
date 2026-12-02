@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { Search, ShoppingCart, Upload, CheckCircle2, Truck, Store, MapPin, ShieldAlert } from "lucide-react";
 import { pharmacies } from "./data/mockData";
+const API_BASE =
+  import.meta.env.VITE_API_BASE_URL ||
+  "https://medquick-backend-production.up.railway.app/api";
 
-const API_BASE = "http://localhost:8080/api";
 
 const ORDER_STEPS = [
   { key: "PLACED", label: "Order Placed" },

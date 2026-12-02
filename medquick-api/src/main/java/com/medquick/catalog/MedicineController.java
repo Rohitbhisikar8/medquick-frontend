@@ -14,7 +14,7 @@ import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequestMapping("/api/medicines")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://TERA-VERCEL-URL.vercel.app"})
 @RequiredArgsConstructor
 public class MedicineController {
     private final MedicineRepository repo;
